@@ -48,7 +48,7 @@ class CardDeliveryFormTest {
                 .click();
 
         $("[data-test-id='notification']")
-                .shouldBe(Condition.visible, Duration.ofSeconds(15));
+                .shouldBe(Condition.visible, Duration.ofSeconds(10));
 
         $("[data-test-id='notification'] .notification__title")
                 .shouldHave(Condition.exactText("Успешно!"), Duration.ofSeconds(15));
